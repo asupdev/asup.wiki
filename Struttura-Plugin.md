@@ -3,8 +3,14 @@
 Ogni package dovrebbe avere un nome cosi' composito **_org.asup.xx.yyyy.zz_**
 * xx = applicazione (2 caratteri)
 * yyyy = modulo (>= 4 caratteri)
-* zz = tecnologia (>=2 caratteri)
+* zz = tecnologia (opzionale, >=2 caratteri)
 
-#### ASUP-INF
+Se un package non possiede la tenologia si intende come plugin modello del framework, tipicamente con le sole caratteristiche:
+* definisce un modello
+* non esporta oggetti (tipicamente _ASUP-INF/file.xmi_)
+* non esporta servizi
+
+#### Struttura
+org.asup.xx.yyyy
 
 #### .GenModel
