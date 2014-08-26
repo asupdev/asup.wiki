@@ -12,8 +12,13 @@ L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di pa
 ### Repository sorgenti
 
 * [Framework] (https://github.com/asupdev/asup.git)
-Include tutti i sorgenti del framework
+
+Include tutti i sorgenti del framework, inviare una mail a asupdev@gmail.com per partecipare allo sviluppo
+
 * [Sme.UP Plugin] (https://gilberto.smea.it/asup/svn/)
-Include i sorgenti per le estensioni Sme.UP
+
+Include i sorgenti per le estensioni Sme.UP, inviare una mail a sviluppo@smeup.com per ottenere le credenziali di accesso
+
 * [Sme.UP ERP] (https://gilberto.smea.it/smeup-erp/svn)
-Include i sorgenti delle librerie Sme.UP convertite tramite As.UP
+
+Include i sorgenti delle librerie Sme.UP convertite tramite As.UP, inviare una mail a sviluppo@smeup.com per ottenere le credenziali di accesso
