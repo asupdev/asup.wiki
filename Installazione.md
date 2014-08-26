@@ -7,6 +7,7 @@ L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di pa
 * [AJDT 4.3] (http://download.eclipse.org/tools/ajdt/43/update)
 * [CDO Updates] (http://download.eclipse.org/modeling/emf/cdo/updates/integration)
 * [Net4J Updates] (http://www.elver.org/eclipse/update)
+* [SVN Integration] (http://download.eclipse.org/technology/subversive/2.0/update-site)
 
 
 
