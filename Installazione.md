@@ -23,4 +23,4 @@ Include i sorgenti per le estensioni Sme.UP, inviare una mail a sviluppo@smeup.c
 
 * [Sme.UP ERP] (https://gilberto.smea.it/smeup-erp/svn)
 
-Include i sorgenti delle librerie Sme.UP convertite, inviare una mail a sviluppo@smeup.com per ottenere le credenziali di accesso
+Include i sorgenti delle librerie Sme.UP ERP convertite, inviare una mail a sviluppo@smeup.com per ottenere le credenziali di accesso
