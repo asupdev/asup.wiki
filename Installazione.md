@@ -1,6 +1,6 @@
 ### Ambiente di sviluppo
 
-L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di partire dal package [Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar) e aggiungere le seguenti estensioni:
+L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di partire dal package [Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar) e aggiungere le seguenti estensioni ai repository p2:
 
 * [DTP 1.12] (http://download.eclipse.org/datatools/updates/1.12)
 * [ECF 3.8.1] (http://download.eclipse.org/rt/ecf/3.8.1/site.p2)
