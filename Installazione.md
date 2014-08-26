@@ -1,1 +1,13 @@
-.
+### Ambiente di sviluppo
+
+L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna)
+
+Si consiglia di partire dal package [Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar)
+
+e quindi aggiungere le seguenti estensioni:
+
+* [CDO Updates] (http://download.eclipse.org/modeling/emf/cdo/updates/integration)
+* [DTP 1.12] (http://download.eclipse.org/datatools/updates/1.12)
+* [ECF 3.8.1] (http://download.eclipse.org/rt/ecf/3.8.1/site.p2)
+* [Net4J Updates] (http://www.elver.org/eclipse/update)
+* [AJDT 4.3] (http://download.eclipse.org/tools/ajdt/43/update)
