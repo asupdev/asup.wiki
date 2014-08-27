@@ -8,7 +8,7 @@ La versione 0.5 e' basata sulle seguenti tecnologie:
 * [Eclipse DTP 1.12] (http://eclipse.org/datatools)
 * [Eclipse JDT 3.7] (http://www.eclipse.org/jdt)
 * [Eclipse ECF 3.8] (http://eclipse.org/ecf)
-* [Eclipse AJDT 2.2.3] (http://eclipse.org/ajdt)
+* [Eclipse AJDT 2.2] (http://eclipse.org/ajdt)
 * [ANTLR 3] (http://www.antlr3.org)
 * [LPG] (http://lpg.sourceforge.net)
 * [ASM 3.3] (http://asm.ow2.org)
