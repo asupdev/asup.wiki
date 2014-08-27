@@ -2,6 +2,7 @@ La versione 0.5 e' basata sulle seguenti tecnologie:
 
 * [Java 1.7] (http://www.oracle.com/java)
 * [OSGI 5.0] (http://www.osgi.org)
+* [Eclipse Equinox] (http://eclipse.org/equinox)
 * [Eclipse EMF 2.10] (http://eclipse.org/emf)
 * [Eclipse CDO 4.3] (http://eclipse.org/cdo)
 * [Eclipse DTP 1.12] (http://eclipse.org/datatools)
