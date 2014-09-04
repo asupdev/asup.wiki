@@ -1,0 +1,1 @@
+Acronimo di _Integrated Query Model_
