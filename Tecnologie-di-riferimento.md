@@ -18,3 +18,5 @@ Tutorial utili:
 
 * [OSGI services] (http://www.vogella.com/tutorials/OSGiServices/article.html)
 * [OSGI modularity] (http://www.vogella.com/tutorials/OSGi/article.html)
+* [Eclipse EMF] (http://www.vogella.com/tutorials/EclipseEMF/article.html)
+* [Eclipse EMF e persistenza] (http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html)
