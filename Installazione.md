@@ -10,7 +10,7 @@ A partire dall'ambiente base è poi possibile attivare gli specifici ambienti di
 
 E' l'ambiente di sviluppo As.UP di alto livello, dedicato allo sviluppo dei plugin. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiungere le seguenti estensioni ai repository p2:
 
-* [As.UP framework](http://http://asupdev.github.io/asup/p2/)
+* [As.UP framework](http://asupdev.github.io/asup/p2/)
 
 ### Ambiente per sviluppo core
 
