@@ -1,4 +1,4 @@
-# 1) Ambiente di sviluppo base
+### Ambiente di sviluppo base
 
 L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di partire dal package [Eclipse Modeling Tools](https://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunar) ed aggiungere ai repository p2 le seguenti estensioni:
 
@@ -22,7 +22,7 @@ E' l'ambiente di sviluppo As.UP a basso livello, che da accesso a tutto il proge
 * [CDO Updates] (http://download.eclipse.org/modeling/emf/cdo/updates/integration)
 * [Net4J Updates] (http://www.elver.org/eclipse/update)
 
-# 2) Repository sorgenti
+### Repository sorgenti
 
 * [Framework] (https://github.com/asupdev/asup.git)
 
