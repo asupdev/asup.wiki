@@ -20,6 +20,9 @@ Tutorial utili:
 * [OSGI modularity] (http://www.vogella.com/tutorials/OSGi/article.html)
 * [Eclipse EMF] (http://www.vogella.com/tutorials/EclipseEMF/article.html)
 * [Eclipse EMF e persistenza] (http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html)
+* [Creare modello EMF in Eclipse] (http://www.rcp-vision.com/?p=603)
+* [Eclipse CDO] (http://www.rcp-vision.com/?p=1285)
 * [Eclipse DTP] (http://www.vogella.com/tutorials/EclipseDataToolsPlatform/article.html)
-* [Eclipse ECF] (http://wiki.eclipse.org/EIG:Getting_Started_with_OSGi_Remote_Services#Service_Consumer:_Discovering_and_Using_the_Remote_Service)
-* 
+* [OSGI Remote Services and ECF] (http://wiki.eclipse.org/OSGi_Remote_Services_and_ECF)
+* [ANTLR 3] (http://meri-stuff.blogspot.it/2011/09/antlr-tutorial-expression-language.html)
+* [LPG] (http://wiki.eclipse.org/Developer's_Guide_to_Getting_Started_with_IMP)
