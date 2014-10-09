@@ -12,3 +12,9 @@ La versione 0.5 e' basata sulle seguenti tecnologie:
 * [ANTLR 3] (http://www.antlr3.org)
 * [LPG] (http://lpg.sourceforge.net)
 * [ASM 3.3] (http://asm.ow2.org)
+
+
+Tutorial utili:
+
+* [OSGI services] (http://www.vogella.com/tutorials/OSGiServices/article.html)
+* [OSGI modularity] (http://www.vogella.com/tutorials/OSGi/article.html)
