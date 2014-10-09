@@ -1,0 +1,1 @@
+![Modello Sviluppo](http://asupdev.github.io/asup/wiki/modello_sviluppo.png)
