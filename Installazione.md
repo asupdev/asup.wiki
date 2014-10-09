@@ -14,7 +14,7 @@ E' l'ambiente di sviluppo As.UP di alto livello, dedicato allo sviluppo dei plug
 
 ### Ambiente per sviluppo core
 
-E' l'a,biente di sviluppo As.UP a basso livello, che da accesso a tutto il progetto. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiugere le seguenti estensioni ai repository p2:
+E' l'ambiente di sviluppo As.UP a basso livello, che da accesso a tutto il progetto. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiugere le seguenti estensioni ai repository p2:
 
 * [DTP 1.12] (http://download.eclipse.org/datatools/updates/1.12)
 * [ECF 3.8.1] (http://download.eclipse.org/rt/ecf/3.8.1/site.p2)
