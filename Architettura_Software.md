@@ -1,1 +1,1 @@
-![Architettura Software](http://asupdev.github.io/asup/wiki/architettura_software.png)
+![Architettura Software](./images/architettura_software.png)

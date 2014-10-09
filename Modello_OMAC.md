@@ -1,1 +1,1 @@
-![Modello OMAC](http://asupdev.github.io/asup/wiki/omac_model.png)
+![Modello OMAC](./images/omac_model.png)
