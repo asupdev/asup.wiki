@@ -20,3 +20,6 @@ Tutorial utili:
 * [OSGI modularity] (http://www.vogella.com/tutorials/OSGi/article.html)
 * [Eclipse EMF] (http://www.vogella.com/tutorials/EclipseEMF/article.html)
 * [Eclipse EMF e persistenza] (http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html)
+* [Eclipse DTP] (http://www.vogella.com/tutorials/EclipseDataToolsPlatform/article.html)
+* [Eclipse ECF] (http://wiki.eclipse.org/EIG:Getting_Started_with_OSGi_Remote_Services#Service_Consumer:_Discovering_and_Using_the_Remote_Service)
+* 
