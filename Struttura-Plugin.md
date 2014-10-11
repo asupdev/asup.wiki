@@ -1,3 +1,7 @@
+#### Indirizzo
+* URI = asup:/omac/bundleName/className
+
+
 #### Nomenclatura
 
 Ogni package dovrebbe avere un nome cosi' composito **_org.asup.xx.yyyy.zz_**
