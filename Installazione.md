@@ -20,7 +20,7 @@ E' l'ambiente di sviluppo As.UP a basso livello, che da accesso a tutto il proge
 * [ECF 3.8.1] (http://download.eclipse.org/rt/ecf/3.8.1/site.p2)
 * [AJDT 4.3] (http://download.eclipse.org/tools/ajdt/43/update)
 * [CDO Updates] (http://download.eclipse.org/modeling/emf/cdo/updates/integration)
-* [Net4J Updates] (http://www.elver.org/eclipse/update)
+* [Net4J Updates] (http://www.elver.org/eclipse/2.1.0/update)
 
 ### Repository sorgenti
 
