@@ -2,7 +2,7 @@
 As.UP e' una piattaforma software, eseguibile su macchina virtuale Java, finalizzata alla migrazione dell' applicativo gestionale [Sme.UP](http://www.smeup.com) e relativo sistema operativo [IBMi](http://en.wikipedia.org/wiki/IBM_i)
 
 Caratteristiche:
-* Conversione ripetibile
+* Migrazione ripetibile
 * Estendibilita' attraverso plugin
 * Sostituibilita' dei componenti
 * Mantenimento del formalismo IBMi
