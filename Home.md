@@ -4,8 +4,8 @@ As.UP e' una piattaforma software, eseguibile su macchina virtuale Java, finaliz
 Caratteristiche:
 * Migrazione ripetibile
 * Mantenimento del formalismo IBMi
-* Estendibilita' attraverso plugin
-* Sostituibilita' dei componenti
+* Estendibilita' e sostituibilita' attraverso plugin
+
 
 
 #### Database:
