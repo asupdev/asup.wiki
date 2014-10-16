@@ -18,8 +18,8 @@ Servizi coinvolti:
 
 * org.asup.db.core.QDatabaseManager: Accesso metadati e manipolazione strutture
 * org.asup.db.syntax.QSyntaxBuilder: Gestione sintassi specifiche per funzioni DDL e DML
-* org.asup.db.syntax.QQueryParser: Plug-in del circuito [MIMO](Circuito_Mimo)
-* org.asup.db.syntax.QQueryConverter: Plug-out del circuito [MIMO](Circuito_Mimo)
+* org.asup.db.syntax.QQueryParser: Plug-in del circuito [MIMO](Definizione_Circuito_Mimo)
+* org.asup.db.syntax.QQueryConverter: Plug-out del circuito [MIMO](Definizione_Circuito_Mimo)
 
 
 Per il database IBM DB2 avremo ad esempio:
