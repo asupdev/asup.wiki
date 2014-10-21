@@ -8,6 +8,10 @@
 * Module
 * Procedure
 
+#### Linking
+* File
+* Data
+
 #### CompilationSetup
 * Model extension
 * Case strategy
