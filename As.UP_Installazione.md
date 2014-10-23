@@ -1,5 +1,5 @@
 ### Ambiente demo
-
+// TODO
 
 ### Ambiente di sviluppo base
 
@@ -9,13 +9,16 @@ L'ambiente di sviluppo As.UP e' basato su Eclipse 4.4 (Luna), si consiglia di pa
 
 A partire dall'ambiente base è poi possibile attivare gli specifici ambienti di sviluppo (plugin e core) secondo le istruzioni presentate nei punti seguenti.
 
-### Ambiente per sviluppo plugin
+#### Ambiente per sviluppo applicativo
+// TODO
+
+#### Ambiente per sviluppo plugin
 
 E' l'ambiente di sviluppo As.UP di alto livello, dedicato allo sviluppo dei plugin. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiungere le seguenti estensioni ai repository p2:
 
 * [As.UP framework](http://asupdev.github.io/asup/p2/)
 
-### Ambiente per sviluppo core
+#### Ambiente per sviluppo core
 
 E' l'ambiente di sviluppo As.UP a basso livello, che da accesso a tutto il progetto. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiugere le seguenti estensioni ai repository p2:
 
