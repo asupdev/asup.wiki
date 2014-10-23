@@ -10,15 +10,16 @@ Caratteristiche:
 
 #### Database:
 * [DB2/400] (http://en.wikipedia.org/wiki/IBM_DB2)
+* DB2
+* MsSQL
+* MySQL
 
-#### Programmi
-
-Linguaggi:
+#### Linguaggi
 * [RPG](http://en.wikipedia.org/wiki/IBM_RPG)
 * [CL] (http://en.wikipedia.org/wiki/IBM_i_Control_Language)
 
 #### Sistema
-
+* IBM Power8LE
 #### Manutenzione
 
 #### Sviluppo
