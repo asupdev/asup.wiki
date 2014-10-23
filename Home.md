@@ -4,7 +4,7 @@ As.UP e' un sistema operativo, eseguibile su macchina virtuale Java, finalizzato
 Caratteristiche:
 * Migrazione ripetibile
 * Mantenimento del formalismo IBMi
-* Estendibilita' e sostituibilita' attraverso plugin
+* Estendibilita' e sostituibilita' dei componenti
 
 
 
