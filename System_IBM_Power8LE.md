@@ -4,7 +4,7 @@ Endianness
 * Big-endian
 * Little-endian
 
-Linux distribution
+## Linux distribution
 - [ ] Fedora
 - [ ] Debian
 - [ ] RedHat
