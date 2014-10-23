@@ -5,10 +5,10 @@ Endianness
 * Little-endian
 
 Linux distribution
-* Fedora
-* Debian
-* RedHat
-* Suse
+- [ ] Fedora
+- [ ] Debian
+- [ ] RedHat
+- [ ] Suse
 
-Database
-* DB2
+Database DB2
+* Nomenclatura database ASUP_VRM (Es: ASUP_051 - As.UP Version 0 Release 5 Modify 1)
