@@ -15,9 +15,9 @@
 
 #### Compatibilita' distros
 - [x] Fedora
-- [] Debian
-- [] RedHat
-- [] Suse
+- [ ] Debian
+- [ ] RedHat
+- [ ] Suse
  
 ### Endianness
 * Big-endian
