@@ -1,6 +1,6 @@
 # IBM Power8 Linux Edition
 
-### Linux distribution
+## Linux distribution
 - [x] Fedora
 - [x] Debian
 - [x] RedHat
@@ -10,7 +10,7 @@
 - [ ] Mint
 - [ ] Lindows
 
-### Database DB2
+## Database DB2
 * Nomenclatura database ASUP_VRM (Es: ASUP_051 - As.UP Version 0 Release 5 Modify 1)
 
 #### Compatibilita' distros
@@ -19,6 +19,6 @@
 - [ ] RedHat
 - [ ] Suse
  
-### Endianness
-* Big-endian
-* Little-endian
+#### Endianness
+- [x] Big-endian
+- [ ] Little-endian
