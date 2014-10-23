@@ -1,4 +1,4 @@
-## IBM Power8 Linux Edition
+# IBM Power8 Linux Edition
  
 ### Endianness
 * Big-endian
