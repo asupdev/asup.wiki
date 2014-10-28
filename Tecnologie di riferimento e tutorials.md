@@ -22,6 +22,7 @@ Tutorial utili:
 * [Eclipse EMF](http://www.vogella.com/tutorials/EclipseEMF/article.html)
 * [Eclipse EMF e persistenza](http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html)
 * [Creare modello EMF in Eclipse](http://www.rcp-vision.com/?p=603)
+* [Eclipse JDT] (http://www.vogella.com/tutorials/EclipseJDT/article.html)
 * [Eclipse CDO](http://www.rcp-vision.com/?p=1285)
 * [Eclipse DTP](http://www.vogella.com/tutorials/EclipseDataToolsPlatform/article.html)
 * [Eclipse DTP: how to use SQL Query Parser](http://www.eclipse.org/datatools/project_sqldevtools/sqltools_doc/SQL%20Query%20Parser%20User%20documentation.htm)
