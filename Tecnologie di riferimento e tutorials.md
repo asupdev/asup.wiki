@@ -29,3 +29,4 @@ Tutorial utili:
 * [OSGI Remote Services and ECF](http://wiki.eclipse.org/OSGi_Remote_Services_and_ECF)
 * [ANTLR 3](http://meri-stuff.blogspot.it/2011/09/antlr-tutorial-expression-language.html)
 * [LPG](http://wiki.eclipse.org/Developer's_Guide_to_Getting_Started_with_IMP)
+* [GIT](http://git-scm.com/book/en/v2)
