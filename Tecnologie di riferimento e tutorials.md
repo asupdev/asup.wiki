@@ -16,6 +16,7 @@ La versione 0.5 e' basata sulle seguenti tecnologie:
 
 Tutorial utili:
 
+* [Debug plugins Eclipse](http://www.vogella.com/tutorials/EclipseCodeAccess/article.html)
 * [CDI in Java](http://jaxenter.com/tutorial-introduction-to-cdi-contexts-and-dependency-injection-for-java-ee-jsr-299-42877.html)
 * [OSGI services](http://www.vogella.com/tutorials/OSGiServices/article.html)
 * [OSGI modularity](http://www.vogella.com/tutorials/OSGi/article.html)
