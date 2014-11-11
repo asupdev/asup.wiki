@@ -31,7 +31,7 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 
 `GRANT DBADM, CREATETAB, BINDADD, CONNECT, CREATE_NOT_FENCED, IMPLICIT_SCHEMA, LOAD ON DATABASE TO USER ASUP`
 
-#### Compatibilita' distros
+#### Compatibilita' distros con DB2
 - [x] Fedora
 - [ ] Debian
 - [ ] RedHat
