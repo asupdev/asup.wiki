@@ -40,3 +40,8 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 #### Endianness
 - [x] Big-endian
 - [ ] Little-endian
+
+#### Clonare una macchina virtuale
+Collegarsi con SSH alla console KVM (medesimi indirizzo/utente/password usati per Kimchi) e digitare
+
+`./asupclone  nomeMacchinaOrigine nomeNuovaMacchina nuovo.indirizzo.ip`
