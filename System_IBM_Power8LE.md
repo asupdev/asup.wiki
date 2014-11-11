@@ -45,3 +45,6 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 Collegarsi con SSH alla console KVM (medesimi indirizzo/utente/password usati per Kimchi) e digitare
 
 `./asupclone  nomeMacchinaOrigine nomeNuovaMacchina nuovo.indirizzo.ip`
+
+Quindi avviare la nuova macchina con
+`virsh start nomeNuovaMacchina `
