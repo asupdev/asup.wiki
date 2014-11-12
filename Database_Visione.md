@@ -5,9 +5,12 @@ Il modello del database viene classificato in:
 * Oggetto -> org.eclipse.datatools.modelbase.sql
 
 ##### Sorgente
-Si riferisce alla parte sorgente del database (DDL), funzionale all'esportazione/restore delle strutture  IBMi, fatta eccezione per alcune [limitazioni] (./Database_IBMi_Vincoli).
-Non ha obblighi di consistenza, nel caso di errori, i sorgenti risultano semplicemente non compilabili/restorabili.
-La modellazione pone particolare attenzione alla manutenzione applicativo (utente di sistema/sviluppatore).
+Si riferisce alla parte sorgente del database (DDL), funzionale all'esportazione/restore delle strutture  IBMi, fatta eccezione per alcune [limitazioni] (./Database_IBMi_Vincoli)
+
+Non ha obblighi di consistenza, nel caso di errori, i sorgenti risultano semplicemente non compilabili/restorabili
+
+La modellazione pone particolare attenzione alla manutenzione applicativo (utente di sistema/sviluppatore)
+
 La serializzazione XMI puo' a tutti gli effetti essere analoga alle DDS del sistema origine IBMi
 
 ##### Oggetto
