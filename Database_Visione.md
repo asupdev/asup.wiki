@@ -6,7 +6,7 @@ Il modello del database viene classificato in:
 
 
 ##### Sorgente
-Si riferisce alla parte sorgente del database (DDL), funzionale all'esportazione/restore delle strutture  IBMi, fatta eccezione per alcune [limitazioni] (./Database_IBMi_Vincoli)
+Si riferisce alla parte sorgente del database, funzionale all'esportazione/restore delle strutture  IBMi, fatta eccezione per alcune [limitazioni] (./Database_IBMi_Vincoli)
 
 Non ha obblighi di consistenza, nel caso di errori, i sorgenti risultano semplicemente non compilabili/restorabili
 
