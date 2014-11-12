@@ -4,6 +4,7 @@ Il modello del database viene classificato in:
 * Sorgente -> org.asup.db.core
 * Oggetto -> org.eclipse.datatools.modelbase.sql
 
+
 ##### Sorgente
 Si riferisce alla parte sorgente del database (DDL), funzionale all'esportazione/restore delle strutture  IBMi, fatta eccezione per alcune [limitazioni] (./Database_IBMi_Vincoli)
 
