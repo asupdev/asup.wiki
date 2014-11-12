@@ -16,6 +16,7 @@ La serializzazione XMI puo' a tutti gli effetti essere analoga alle DDS del sist
 
 ##### Oggetto
 Si riferisce alla parte di runtime, necessita' quindi di una connessione al database
+
 La classificazione poggia sul progetto [Eclipse DTP] (http://eclipse.org/datatools) modellato secondo lo standard [SQL ANSI 2003] (./docs/SQL2003-standard.pdf)
 
 
