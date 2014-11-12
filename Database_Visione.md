@@ -21,7 +21,8 @@ La classificazione poggia sul progetto [Eclipse DTP] (http://eclipse.org/datatoo
 
 ### Manipolazione (DML)
 
-Al fine di gestire i differenti dialetti SQL
+Al fine di gestire i differenti dialetti SQL..
+
 //TODO
 
 
