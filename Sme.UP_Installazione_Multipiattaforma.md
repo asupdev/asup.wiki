@@ -11,5 +11,4 @@
      RSTXMI OBJ(P_MULT/*ALL)
 
 * Ricevere le librerie del sistema informativo 
-
      RUNMBR FILE(P_MULT/MUSRC) MBR(RECEIVE)
