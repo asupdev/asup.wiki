@@ -13,3 +13,11 @@
 * Ricevere le librerie del sistema informativo
 
      RUNMBR FILE(P_MULT/MUSRC) MBR(RECEIVE)
+
+* Restorare le librerie del sistema informativo
+
+     RUNMBR FILE(P_MULT/MUSRC) MBR(RESTORE)
+
+* Compilare le librerie del sistema informativo
+
+     RUNMBR FILE(P_MULT/MUSRC) MBR(COMPILE)
