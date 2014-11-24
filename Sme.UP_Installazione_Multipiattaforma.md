@@ -14,7 +14,7 @@ modificare gli indirizzi 127.0.0.1 secondo le necessita'
 
 
 ## Database
-ASUP_052
+ASUP053
 
 Sono attualmente supportati i database UDB DB2 e SQL Server
 
