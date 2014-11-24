@@ -1,5 +1,5 @@
 ### Nomenclatura
-* Database ASUP_VRM (Es: ASUP_051 - As.UP Version 0 Release 5 Modify 1)
+* Database ASUP_VRM (Es: ASUP051 - As.UP Version 0 Release 5 Modify 1)
 
 ### Definizione (DDL)
 
