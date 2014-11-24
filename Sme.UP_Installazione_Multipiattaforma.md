@@ -4,8 +4,11 @@
 
 ## Tabella Host
 asup-as1 127.0.0.1
+
 asup-db1 127.0.0.1
+
 asup-co1 127.0.01
+
 
 modificare gli indirizzi 127.0.0.1 secondo le necessita'
 
