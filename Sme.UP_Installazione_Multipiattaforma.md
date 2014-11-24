@@ -27,6 +27,7 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 * Eseguire il restore della libreria P_MULT 
 
      RSTXMI OBJ(P_MULT/*ALL)
+     RSTXMI OBJ(P_MULT/*ALL) REPLACE(N)
 
 * Ricevere le librerie del sistema informativo
 
