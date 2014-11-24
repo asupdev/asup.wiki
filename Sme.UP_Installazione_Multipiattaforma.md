@@ -1,5 +1,20 @@
 #### Installazione
 
+### Requisiti
+
+## Tabella Host
+asup-as1 127.0.0.1
+asup-db1 127.0.0.1
+asup-co1 127.0.01
+
+modificare gli indirizzi 127.0.0.1 secondo le necessita'
+
+
+## Database
+ASUP_052
+
+Sono attualmente supportati i database UDB DB2 e SQL Server
+
 * Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
 
 * Ricevere la libreria P_MULT 
