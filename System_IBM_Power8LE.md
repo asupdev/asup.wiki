@@ -20,7 +20,7 @@ http://www.ibm.com/developerworks/data/library/techarticle/0212wieser/
 
 Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due TableSpace con pagine di dimensioni diverse:
 
-`CREATE DATABASE ASUP050 USING CODESET UTF-8 TERRITORY IT`
+`CREATE DATABASE ASUP_053 USING CODESET UTF-8 TERRITORY IT`
 
 `CREATE BUFFERPOOL BP3 SIZE 2000 PAGESIZE 8K`
 
