@@ -20,11 +20,11 @@ http://www.ibm.com/developerworks/data/library/techarticle/0212wieser/
 
 Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due TableSpace con pagine di dimensioni diverse:
 
-`CREATE DATABASE ASUP_053 USING CODESET UTF-8 TERRITORY IT`
+`CREATE DATABASE ASUP_053 USING CODESET ISO-8859-1 TERRITORY IT`
 
 `CREATE BUFFERPOOL BP3 SIZE 2000 PAGESIZE 8K`
 
-`CREATE TABLESPACE USERSPACE3 PAGESIZE 8K MANAGED BY SYSTEM ('/home/db2inst1/db2inst1/NODE0000/ASUP050/T3/C3.LRG') BUFFERPOOL BP3`
+`CREATE TABLESPACE USERSPACE3 PAGESIZE 8K MANAGED BY SYSTEM ('/home/db2inst1/db2inst1/NODE0000/ASUP_053/T3/C3.LRG') BUFFERPOOL BP3`
 
 * Esempio comando per attribuzione permessi amministativi ad un utente
 
