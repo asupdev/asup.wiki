@@ -13,7 +13,7 @@
 ## Database DB2
 * Esempio comando per creazione DB:
 
-`CREATE DATABASE ASUP_053 USING CODESET UTF-8 TERRITORY IT PAGESIZE 32 K`
+`CREATE DATABASE ASUP_053 USING CODESET ISO-8859-1 TERRITORY IT PAGESIZE 32 K`
 
 Si noti che la dimensione minima delle pagine deve essere 8 K per garantire la creazione di tabelle con grande lunghezza record. Si veda ad esempio:
 http://www.ibm.com/developerworks/data/library/techarticle/0212wieser/
