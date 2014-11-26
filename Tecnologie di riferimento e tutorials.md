@@ -32,3 +32,4 @@ Tutorial utili:
 * [ANTLR 3](http://meri-stuff.blogspot.it/2011/09/antlr-tutorial-expression-language.html)
 * [LPG](http://wiki.eclipse.org/Developer's_Guide_to_Getting_Started_with_IMP)
 * [GIT](http://git-scm.com/book/it/v1)
+* [Eclipse extension point] (http://www.vogella.com/tutorials/EclipseExtensionPoint/article.html)
