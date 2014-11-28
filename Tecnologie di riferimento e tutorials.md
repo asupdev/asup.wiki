@@ -33,3 +33,4 @@ Tutorial utili:
 * [LPG](http://wiki.eclipse.org/Developer's_Guide_to_Getting_Started_with_IMP)
 * [GIT](http://git-scm.com/book/it/v1)
 * [Eclipse extension point] (http://www.vogella.com/tutorials/EclipseExtensionPoint/article.html)
+* [Adapters] (https://www.eclipse.org/articles/article.php?file=Article-Adapters/index.html)
