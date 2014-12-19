@@ -36,6 +36,7 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 `GRANT DBADM, CREATETAB, BINDADD, CONNECT, CREATE_NOT_FENCED, IMPLICIT_SCHEMA, LOAD ON DATABASE TO USER ASUP`
 
 * Script di utilità
+
 Si veda:
 
 https://github.com/asupdev/asup/tree/master/ZScripts/db2
