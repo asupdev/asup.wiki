@@ -11,6 +11,11 @@
 - [ ] Lindows
 
 ## Database DB2
+* Avviare il servizio DB2 su Linux se è bloccato:
+Collegarsi con un utente con privilegi sufficienti (es. db2inst1) e digitare:
+
+`db2 start database manager`
+
 * Esempio comando per creazione DB:
 
 `CREATE DATABASE ASUP_053 USING CODESET ISO-8859-1 TERRITORY IT PAGESIZE 32 K`
@@ -30,11 +35,16 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 
 `GRANT DBADM, CREATETAB, BINDADD, CONNECT, CREATE_NOT_FENCED, IMPLICIT_SCHEMA, LOAD ON DATABASE TO USER ASUP`
 
+* Script di utilità
+Si veda:
+
+https://github.com/asupdev/asup/tree/master/ZScripts/db2
+
 #### Compatibilita' distros con DB2
 - [x] Fedora
 - [ ] Debian
-- [ ] RedHat
-- [ ] Suse
+- [x] RedHat
+- [x] Suse
  
 #### Endianness
 - [x] Big-endian
