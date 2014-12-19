@@ -12,6 +12,7 @@
 
 ## Database DB2
 * Avviare il servizio DB2 su Linux se è bloccato:
+
 Collegarsi con un utente con privilegi sufficienti (es. db2inst1) e digitare:
 
 `db2 start database manager`
