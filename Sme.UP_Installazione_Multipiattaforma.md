@@ -32,12 +32,12 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 
 * Ricevere le librerie del sistema informativo
 
-     RUNMBR FILE(P_MULT/MUSRC) MBR(RECEIVE)
+     RUNMBR FILE(P_MULT/SCP_ASUP) MBR(RECEIVE)
 
 * Restorare le librerie del sistema informativo
 
-     RUNMBR FILE(P_MULT/MUSRC) MBR(RESTORE)
+     RUNMBR FILE(P_MULT/SCP_ASUP) MBR(RESTORE)
 
 * Compilare le librerie del sistema informativo
 
-     RUNMBR FILE(P_MULT/MUSRC) MBR(COMPILE)
+     RUNMBR FILE(P_MULT/SCP_ASUP) MBR(COMPILE)
