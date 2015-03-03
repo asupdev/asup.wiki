@@ -20,7 +20,9 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 
 # Installazione ambiente
 
-** Metodo 1
+
+***
+Metodo 1
 * Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
 
 * Eseguire il comando di installazione
