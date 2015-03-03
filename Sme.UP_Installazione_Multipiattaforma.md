@@ -18,6 +18,15 @@ ASUP053
 
 Sono attualmente supportati i database UDB DB2 e SQL Server
 
+# Installazione ambiente
+
+** Metodo 1
+* Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
+
+* Eseguire il comando di installazione
+     CALL PGM(QSYS/MUAPI07)
+
+** Metodo 2
 * Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
 
 * Ricevere la libreria P_MULT 
