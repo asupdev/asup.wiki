@@ -25,7 +25,7 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 * Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
 
 * Eseguire il comando di installazione
-     CALL PGM(QSYS/MUAPI07)
+     CALL PGM(QSYS/MUAPIUT07)
 
 ##### Metodo 2
 
