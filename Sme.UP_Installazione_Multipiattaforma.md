@@ -27,8 +27,8 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 * Eseguire il comando di installazione
      CALL PGM(QSYS/MUAPI07)
 
-Metodo 2
-***
+##### Metodo 2
+
 * Collegarsi alla [console](As.UP_Console) con il profilo utente QASUP
 
 * Ricevere la libreria P_MULT 
