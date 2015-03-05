@@ -38,8 +38,11 @@ Nel caso si debbano inserire/cancellare molte informazioni in una sola transazio
 Il file di log transazioni per il database è pieno`
 
 `UPDATE DATABASE CONFIGURATION FOR db_name USING LOGFILSIZ 1024`
+
 `UPDATE DATABASE CONFIGURATION FOR db_name USING LOGPRIMARY 20`
+
 `UPDATE DATABASE CONFIGURATION FOR db_name USING LOGSECOND 236`
+
 
 * Esempio comando per attribuzione permessi amministativi ad un utente
 
