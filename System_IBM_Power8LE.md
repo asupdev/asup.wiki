@@ -32,6 +32,15 @@ Per ottimizzare l'utilizzo dello spazio disco è anche possibile usare due Table
 
 `CREATE TABLESPACE USERSPACE3 PAGESIZE 8K MANAGED BY SYSTEM ('/home/db2inst1/db2inst1/NODE0000/ASUP_053/T3/C3.LRG') BUFFERPOOL BP3`
 
+* Comandi per aumentare dimensione file log transazioni
+
+Nel caso si debbano inserire/cancellare molte informazioni in una sola transazione, occorre modificare i parametri relativi a numero e dimensione dei file di log (altrimenti è possibile generare l'errore: `SQL0964C
+Il file di log transazioni per il database è pieno`
+
+`UPDATE DATABASE CONFIGURATION FOR db_name USING LOGFILSIZ 1024`
+`UPDATE DATABASE CONFIGURATION FOR db_name USING LOGPRIMARY 20`
+`UPDATE DATABASE CONFIGURATION FOR db_name USING LOGSECOND 236`
+
 * Esempio comando per attribuzione permessi amministativi ad un utente
 
 `GRANT DBADM, CREATETAB, BINDADD, CONNECT, CREATE_NOT_FENCED, IMPLICIT_SCHEMA, LOAD ON DATABASE TO USER ASUP`
