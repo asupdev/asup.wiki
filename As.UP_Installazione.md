@@ -23,7 +23,7 @@ E' l'ambiente di sviluppo As.UP di alto livello, dedicato allo sviluppo dei plug
 E' l'ambiente di sviluppo As.UP a basso livello, che da accesso a tutto il progetto. Per settare questo ambiente, partire dall'ambiente di sviluppo base ed aggiugere le seguenti estensioni ai repository p2:
 
 * [DTP 1.12] (http://download.eclipse.org/datatools/updates/1.12)
-* [ECF 3.8.1] (http://download.eclipse.org/rt/ecf/3.8.1/site.p2)
+* [ECF 3.9.2] (http://download.eclipse.org/rt/ecf/3.9.2/site.p2)
 * [AJDT 4.3] (http://download.eclipse.org/tools/ajdt/43/update)
 * [CDO Updates] (http://download.eclipse.org/modeling/emf/cdo/updates/integration)
 * [Net4J Updates] (http://www.elver.org/eclipse/2.1.0/update)
