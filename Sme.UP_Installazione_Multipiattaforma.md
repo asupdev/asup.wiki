@@ -26,6 +26,8 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 
 * Eseguire il comando di installazione
      CALL PGM(QSYS/MUAPIUT07)
+* Eseguire il comando per ricezione database
+     CALL PGM(QSYS/MUAPIUT10)
 
 ##### Metodo 2
 
@@ -52,3 +54,7 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 * Compilare le librerie del sistema informativo
 
      RUNMBR FILE(P_MULT/SCP_ASUP) MBR(COMPILE)
+
+* Restore del database
+
+     RCVDTB LIB(LIBRERIA) TBL(\*ALL) REPLACE(\*YES)
