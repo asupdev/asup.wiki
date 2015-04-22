@@ -20,6 +20,7 @@ Tutorial utili:
 * [CDI in Java](http://jaxenter.com/tutorial-introduction-to-cdi-contexts-and-dependency-injection-for-java-ee-jsr-299-42877.html)
 * [OSGI services](http://www.vogella.com/tutorials/OSGiServices/article.html)
 * [OSGI modularity](http://www.vogella.com/tutorials/OSGi/article.html)
+* [OSGI all] (https://dev.eclipse.org/mhonarc/lists/ecf-dev/msg07594.html)
 * [Eclipse EMF](http://www.vogella.com/tutorials/EclipseEMF/article.html)
 * [Eclipse EMF e persistenza](http://www.vogella.com/tutorials/EclipseEMFPersistence/article.html)
 * [Creare modello EMF in Eclipse](http://www.rcp-vision.com/?p=603)
