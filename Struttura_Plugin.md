@@ -18,4 +18,4 @@ org.asup.xx.yyyy
 #### .GenModel
 
 #### Creazione di un product
-Il file plugin.xml nel progetto ord.asup.os.core definisce le estensioni a org.eclipse.core.runtime.products che possono essere utilizzate in un .product
+Il file plugin.xml nel progetto org.asup.os.core definisce le estensioni a org.eclipse.core.runtime.products che possono essere utilizzate in un .product
