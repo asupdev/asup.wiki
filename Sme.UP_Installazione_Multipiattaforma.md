@@ -35,7 +35,7 @@ Sono attualmente supportati i database UDB DB2 e SQL Server
 
 * Ricevere la libreria P_MULT 
 
-    RCVXMI LIB(P_MULT)
+    RCVXMI OBJ(P_MULT/*ALL)
 
 * Eseguire il restore della libreria P_MULT 
 
