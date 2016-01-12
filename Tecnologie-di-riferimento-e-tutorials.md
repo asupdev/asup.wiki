@@ -1,3 +1,6 @@
+**SPOSTATA IN DOC ATTIVA NEL DOCUMENTO ASBASE_02**
+
+
 La versione 0.5 e' basata sulle seguenti tecnologie:
 
 * [Java 1.7](http://www.oracle.com/java)
